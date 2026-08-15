@@ -1,0 +1,380 @@
+{
+  "logo/horizontal": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2025-11-17-at-16-51-13-re-140befd0.png",
+    "searchQuery": "knb logo red oval badge",
+    "alternatives": [
+      "/airo-assets/uploads/logo-horizontal-79e9689e.jpg"
+    ],
+    "userModified": true,
+    "createdAt": "2026-08-14T21:04:43.167Z",
+    "lastUpdated": "2026-08-14T21:22:57.020Z",
+    "uploadSources": {
+      "/airo-assets/uploads/logo-horizontal-79e9689e.jpg": "upload-1786741381019-lAiKI3SL.jpeg"
+    },
+    "uploadContentHash": "ecbbe6b0c963f8c4d86ad634305346df46b89d42c12224b1596f6904051cfa15",
+    "caption": "knb logo red oval badge"
+  },
+  "logo/primary": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-horizontal-79e9689e.jpg",
+    "searchQuery": "",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-08-14T21:04:43.167Z",
+    "lastUpdated": "2026-08-14T21:04:43.167Z",
+    "naturalOrientation": "square",
+    "uploadSources": {
+      "/airo-assets/uploads/logo-horizontal-79e9689e.jpg": "upload-1786741381019-lAiKI3SL.jpeg"
+    }
+  },
+  "products/quaker-oats": {
+    "requestedSize": {
+      "width": 300,
+      "height": 300,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1030319620",
+    "searchQuery": "oatmeal cereal breakfast product box white background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1364651767"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T21:04:43.882Z",
+    "lastUpdated": "2026-08-14T21:04:43.882Z",
+    "gettyId": "1030319620",
+    "alternativeGettyIds": [
+      "1364651767"
+    ]
+  },
+  "categories/personal-care": {
+    "requestedSize": {
+      "width": 400,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2248987918",
+    "searchQuery": "personal care beauty products skincare haircare bathroom shelf",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2222750649",
+      "https://img1.wsimg.com/isteam/getty/1350393074"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T21:04:44.573Z",
+    "lastUpdated": "2026-08-14T21:04:44.573Z",
+    "gettyId": "2248987918",
+    "alternativeGettyIds": [
+      "2222750649",
+      "1350393074"
+    ]
+  },
+  "products/tide-detergent": {
+    "requestedSize": {
+      "width": 300,
+      "height": 300,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/679398414",
+    "searchQuery": "laundry detergent bottle cleaning product white background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1474194275"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T21:04:44.836Z",
+    "lastUpdated": "2026-08-14T21:04:44.836Z",
+    "gettyId": "679398414",
+    "alternativeGettyIds": [
+      "1474194275"
+    ]
+  },
+  "pages/home/hero": {
+    "requestedSize": {
+      "width": 1200,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "compositions": "wide_shot",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2257922021",
+    "searchQuery": "American grocery store shelves food products bright clean retail",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2265113309",
+      "https://img1.wsimg.com/isteam/getty/2277146214"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T21:04:45.247Z",
+    "lastUpdated": "2026-08-14T21:04:45.247Z",
+    "gettyId": "2257922021",
+    "alternativeGettyIds": [
+      "2265113309",
+      "2277146214"
+    ]
+  },
+  "products/coca-cola": {
+    "requestedSize": {
+      "width": 300,
+      "height": 300,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/97929744",
+    "searchQuery": "cola soda drink can beverage product white background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2162256904"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T21:04:45.693Z",
+    "lastUpdated": "2026-08-14T21:04:45.693Z",
+    "gettyId": "97929744",
+    "alternativeGettyIds": [
+      "2162256904"
+    ]
+  },
+  "products/campbell-soup": {
+    "requestedSize": {
+      "width": 300,
+      "height": 300,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/528919978",
+    "searchQuery": "canned soup tomato soup can product white background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1435156554"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T21:04:46.066Z",
+    "lastUpdated": "2026-08-14T21:04:46.066Z",
+    "gettyId": "528919978",
+    "alternativeGettyIds": [
+      "1435156554"
+    ]
+  },
+  "products/dove-body-wash": {
+    "requestedSize": {
+      "width": 300,
+      "height": 300,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2244291613",
+    "searchQuery": "body wash shower gel bottle personal care product white background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/172447775"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T21:04:46.645Z",
+    "lastUpdated": "2026-08-14T21:04:46.645Z",
+    "gettyId": "2244291613",
+    "alternativeGettyIds": [
+      "172447775"
+    ]
+  },
+  "categories/household": {
+    "requestedSize": {
+      "width": 400,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2248640903",
+    "searchQuery": "household cleaning products laundry detergent home supplies",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2244168685",
+      "https://img1.wsimg.com/isteam/getty/187248786"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T21:04:48.163Z",
+    "lastUpdated": "2026-08-14T21:04:48.163Z",
+    "gettyId": "2248640903",
+    "alternativeGettyIds": [
+      "2244168685",
+      "187248786"
+    ]
+  },
+  "categories/food-groceries": {
+    "requestedSize": {
+      "width": 400,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2260150971",
+    "searchQuery": "fresh food groceries supermarket aisle American products",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2195049895",
+      "https://img1.wsimg.com/isteam/getty/1569771382"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T21:04:48.541Z",
+    "lastUpdated": "2026-08-14T21:04:48.541Z",
+    "gettyId": "2260150971",
+    "alternativeGettyIds": [
+      "2195049895",
+      "1569771382"
+    ]
+  },
+  "categories/beverages": {
+    "requestedSize": {
+      "width": 400,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2214877340",
+    "searchQuery": "American beverages drinks bottles cans juice soda assortment",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/949158552",
+      "https://img1.wsimg.com/isteam/getty/2213617909"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T21:04:49.316Z",
+    "lastUpdated": "2026-08-14T21:04:49.316Z",
+    "gettyId": "2214877340",
+    "alternativeGettyIds": [
+      "949158552",
+      "2213617909"
+    ]
+  },
+  "products/heinz-ketchup": {
+    "requestedSize": {
+      "width": 300,
+      "height": 300,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2212736724",
+    "searchQuery": "condiment sauce bottle food product isolated",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1449135791"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T21:04:57.798Z",
+    "lastUpdated": "2026-08-14T21:04:57.798Z",
+    "gettyId": "2212736724",
+    "alternativeGettyIds": [
+      "1449135791"
+    ]
+  },
+  "pages/home/promo-banner-1": {
+    "requestedSize": {
+      "width": 900,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1472060133",
+    "searchQuery": "flash sale grocery products promotional banner dark background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1375033302",
+      "https://img1.wsimg.com/isteam/getty/2224176800"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T21:12:55.637Z",
+    "lastUpdated": "2026-08-14T21:12:55.637Z",
+    "gettyId": "1472060133",
+    "alternativeGettyIds": [
+      "1375033302",
+      "2224176800"
+    ]
+  },
+  "pages/home/promo-banner-2": {
+    "requestedSize": {
+      "width": 900,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1465366017",
+    "searchQuery": "beauty personal care skincare products flat lay clean background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2285231289",
+      "https://img1.wsimg.com/isteam/getty/2263126554"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T21:13:02.958Z",
+    "lastUpdated": "2026-08-14T21:13:02.958Z",
+    "gettyId": "1465366017",
+    "alternativeGettyIds": [
+      "2285231289",
+      "2263126554"
+    ]
+  },
+  "pages/home/promo-banner-3": {
+    "requestedSize": {
+      "width": 900,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2206210783",
+    "searchQuery": "food pantry bulk groceries assortment flat lay overhead",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2263173851",
+      "https://img1.wsimg.com/isteam/getty/1224331240"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T21:13:08.849Z",
+    "lastUpdated": "2026-08-14T21:13:08.849Z",
+    "gettyId": "2206210783",
+    "alternativeGettyIds": [
+      "2263173851",
+      "1224331240"
+    ]
+  },
+  "uploads/hero-whatsapp-image-2025-11-17-at-16-51-13-re": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2025-11-17-at-16-51-13-re-140befd0.png",
+    "searchQuery": "knb logo red oval badge",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-08-14T21:22:43.802Z",
+    "lastUpdated": "2026-08-14T21:22:43.802Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-whatsapp-image-2025-11-17-at-16-51-13-re-140befd0.png": "6zcllfl8qy_1786742563122_file_rqvZ1AIa-z.png"
+    },
+    "uploadContentHash": "ce5efb807b65af51bafde212d68541b3851a3d6f52dd8c0ff492ba11f74ede56",
+    "caption": "knb logo red oval badge"
+  }
+}

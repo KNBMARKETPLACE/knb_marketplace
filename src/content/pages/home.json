@@ -1,0 +1,216 @@
+{
+  "stats": [
+    {
+      "id": "s1",
+      "value": "1,400+",
+      "label": "Products"
+    },
+    {
+      "id": "s2",
+      "value": "6",
+      "label": "Categories"
+    },
+    {
+      "id": "s3",
+      "value": "GH₵",
+      "label": "Local Pricing"
+    },
+    {
+      "id": "s4",
+      "value": "Fast",
+      "label": "Delivery"
+    }
+  ],
+  "promoBanners": [
+    {
+      "id": "pb1",
+      "tag": "Flash Sale",
+      "tagColor": "red",
+      "headline": "Up to 30% Off Household Essentials",
+      "subtext": "Stock up on cleaning, laundry & kitchen must-haves at unbeatable prices.",
+      "cta": "Shop the Sale",
+      "ctaHref": "/deals",
+      "discount": "Up to 30% OFF"
+    },
+    {
+      "id": "pb2",
+      "tag": "New Arrivals",
+      "tagColor": "green",
+      "headline": "Fresh Beauty & Personal Care Picks",
+      "subtext": "Discover the latest skincare, grooming & wellness products just landed in store.",
+      "cta": "Explore Now",
+      "ctaHref": "/new-arrivals",
+      "discount": "Just Landed"
+    },
+    {
+      "id": "pb3",
+      "tag": "Weekend Deal",
+      "tagColor": "amber",
+      "headline": "Buy More, Save More on Food & Beverages",
+      "subtext": "Bulk up your pantry — special bundle pricing on selected food & drink items.",
+      "cta": "See Bundles",
+      "ctaHref": "/deals",
+      "discount": "Bundle Savings"
+    }
+  ],
+  "freeDelivery": {
+    "text": "Free Delivery on Orders Over",
+    "threshold": "GH₵200",
+    "cta": "Shop Now",
+    "ctaHref": "/shop"
+  },
+  "categories": {
+    "heading": "Shop by Category",
+    "subheading": "Everything Under One Roof",
+    "items": [
+      {
+        "id": "cat-1",
+        "name": "Food & Beverage",
+        "description": "Farm-fresh produce & pantry staples",
+        "href": "/shop/food-groceries",
+        "badge": "Most Popular"
+      },
+      {
+        "id": "cat-2",
+        "name": "Home & Kitchen",
+        "description": "Essentials for every room",
+        "href": "/shop/household",
+        "badge": ""
+      },
+      {
+        "id": "cat-3",
+        "name": "New Arrivals",
+        "description": "Latest products in store",
+        "href": "/new-arrivals",
+        "badge": "New"
+      },
+      {
+        "id": "cat-4",
+        "name": "Personal Care",
+        "description": "Beauty, skincare & grooming",
+        "href": "/shop/personal-care",
+        "badge": ""
+      },
+      {
+        "id": "cat-5",
+        "name": "Health & Wellness",
+        "description": "Vitamins, supplements & more",
+        "href": "/shop/health",
+        "badge": ""
+      },
+      {
+        "id": "cat-6",
+        "name": "Household",
+        "description": "Cleaning, laundry & home essentials",
+        "href": "/shop/household",
+        "badge": ""
+      }
+    ]
+  },
+  "deals": {
+    "heading": "Today's Hot Deals",
+    "subtext": "Exclusive discounts — updated daily while stocks last",
+    "viewAllHref": "/deals",
+    "note": "Deals refresh daily — grab yours before they're gone!",
+    "items": [
+      {
+        "id": "deal-1",
+        "badge": "Ends Tonight",
+        "badgeColor": "red",
+        "discount": "29%",
+        "name": "Household Bundle Pack",
+        "description": "Detergent, bleach & floor cleaner combo",
+        "salePrice": "GH₵ 59.99",
+        "originalPrice": "GH₵ 85.00"
+      },
+      {
+        "id": "deal-2",
+        "badge": "Weekend Only",
+        "badgeColor": "amber",
+        "discount": "26%",
+        "name": "Skincare Starter Kit",
+        "description": "Cleanser, toner & moisturiser set",
+        "salePrice": "GH₵ 89.00",
+        "originalPrice": "GH₵ 120.00"
+      },
+      {
+        "id": "deal-3",
+        "badge": "Bulk Save",
+        "badgeColor": "green",
+        "discount": "25%",
+        "name": "Pantry Essentials Box",
+        "description": "Rice, cooking oil, tomato paste & spices",
+        "salePrice": "GH₵ 149.00",
+        "originalPrice": "GH₵ 200.00"
+      },
+      {
+        "id": "deal-4",
+        "badge": "Limited Stock",
+        "badgeColor": "red",
+        "discount": "27%",
+        "name": "Party Starter Pack",
+        "description": "Cups, plates, napkins & decorations",
+        "salePrice": "GH₵ 69.00",
+        "originalPrice": "GH₵ 95.00"
+      },
+      {
+        "id": "deal-5",
+        "badge": "New In",
+        "badgeColor": "blue",
+        "discount": "29%",
+        "name": "Kids Stationery Set",
+        "description": "Pens, notebooks, crayons & ruler",
+        "salePrice": "GH₵ 39.00",
+        "originalPrice": "GH₵ 55.00"
+      },
+      {
+        "id": "deal-6",
+        "badge": "Hot Pick",
+        "badgeColor": "amber",
+        "discount": "28%",
+        "name": "Health & Wellness Combo",
+        "description": "Vitamins, hand sanitiser & face masks",
+        "salePrice": "GH₵ 79.00",
+        "originalPrice": "GH₵ 110.00"
+      }
+    ]
+  },
+  "promise": {
+    "heading": "Why Families Love KNB",
+    "subtext": "We built KNB Marketplace around one idea — your family deserves quality products, fair prices, and a shopping experience that feels effortless.",
+    "items": [
+      {
+        "id": "p1",
+        "icon": "lock",
+        "title": "Secure Payments",
+        "description": "Pay safely with mobile money or card — your transactions are always protected."
+      },
+      {
+        "id": "p2",
+        "icon": "truck",
+        "title": "Fast Delivery",
+        "description": "Same-day and next-day delivery across Accra and surrounding areas."
+      },
+      {
+        "id": "p3",
+        "icon": "shield",
+        "title": "Quality Products",
+        "description": "Every item sourced from trusted suppliers and verified for quality."
+      },
+      {
+        "id": "p4",
+        "icon": "refresh",
+        "title": "Easy Returns",
+        "description": "Not satisfied? Return within 2 days — no questions asked."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "One Stop. Every Need.",
+    "subtext": "Browse 1,400+ products and get them delivered to your door.",
+    "cta": "Shop Now",
+    "ctaHref": "/shop",
+    "supportText": "Need help? Chat with KNB Support",
+    "supportSubtext": "We typically reply in minutes."
+  }
+}
